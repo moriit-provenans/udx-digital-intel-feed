@@ -6,7 +6,7 @@
   "consumer": "Smith / udx.co.jp",
   "req": "REQ-SMITH-20260718-003",
   "status": "phase1_mvp_seed",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-14",
   "cadence": {
     "trends": "weekly",
     "ef_epi": "annual",
@@ -20,7 +20,7 @@
     "veritas",
     "track"
   ],
-  "note": "Phase1 MVP: PROVE reuse + EF EPI(117 geos) + Trends. Trends slot kept prior seed / skipped (all trends failed or blocked; detail={'udx.search.trends_multilang_seo_jp': \"fail:TypeError:Retry.__init__() got an unexpected keyword argument 'method_whitelist'\", 'udx.search.trends_ma_cdp_jp': \"fail:TypeError:Retry.__init__() got an unexpected keyword argument 'method_whitelist'\", 'udx.search.trends_llmo_jp': \"fail:TypeError:Retry.__init__() got an unexpected keyword argument 'method_whitelist'\"})",
+  "note": "Phase1 MVP: PROVE reuse + EF EPI(111 geos) + Trends. Trends slot kept prior seed / skipped (all trends failed or blocked; detail={'udx.search.trends_multilang_seo_jp': \"fail:TypeError:Retry.__init__() got an unexpected keyword argument 'method_whitelist'\", 'udx.search.trends_ma_cdp_jp': \"fail:TypeError:Retry.__init__() got an unexpected keyword argument 'method_whitelist'\", 'udx.search.trends_llmo_jp': \"fail:TypeError:Retry.__init__() got an unexpected keyword argument 'method_whitelist'\"})",
   "live_metrics": [
     "udx.infra.fixed_broadband",
     "udx.infra.internet_penetration",

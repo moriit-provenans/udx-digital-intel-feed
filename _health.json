@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-14",
   "feed_status": "phase1_mvp",
   "live_series": 12,
   "stale_series": [],
-  "ef_epi_geos": 117,
+  "ef_epi_geos": 111,
   "note": "Trends slot kept prior seed / skipped (all trends failed or blocked; detail={'udx.search.trends_multilang_seo_jp': \"fail:TypeError:Retry.__init__() got an unexpected keyword argument 'method_whitelist'\", 'udx.search.trends_ma_cdp_jp': \"fail:TypeError:Retry.__init__() got an unexpected keyword argument 'method_whitelist'\", 'udx.search.trends_llmo_jp': \"fail:TypeError:Retry.__init__() got an unexpected keyword argument 'method_whitelist'\"})"
 }
